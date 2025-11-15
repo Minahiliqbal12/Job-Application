@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f0f0;
+    padding: 30px;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.container h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.container h2 span {
+    font-size: 18px;
+    color: gray;
+}
+
+/* Form Layout */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.input-group {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group.full {
+    width: 100%;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Apply Now Button */
+.btn {
+    align-self: flex-end;
+    padding: 12px 25px;
+    background: #e84d4d;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+     transition: 0.3 ease-in;
+}
+
+.btn:hover {
+   
+    background-color: aliceblue;
+    border: 2px solid red;
+    color:black;
+    transition: 0.3 ease-out;
+    cursor: pointer;
+}
+
+/* ------
+    Responsive Mobile Design
+   ------ */
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .row {
+        flex-direction: column;   
+    }
+
+    .input-group {
+        width: 100%;
+    }
+
+    .btn {
+        align-self: center;       
+        width: 100%;             
+        text-align: center;
+    }
+}
